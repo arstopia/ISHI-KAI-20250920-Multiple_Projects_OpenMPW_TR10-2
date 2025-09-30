@@ -1,0 +1,5 @@
+---
+target: opamp
+reference: lvs_work/opamp_reference.cir.txt
+netlist: "/home/ishi-kai/.xschem/simulations/opamp.spice"
+schematic: "/home/ishi-kai/.xschem/simulations/opamp.spice"
